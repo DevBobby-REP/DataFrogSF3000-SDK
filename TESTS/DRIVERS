@@ -1,0 +1,8 @@
+#ifndef SF3000_DRIVERS_H
+#define SF3000_DRIVERS_H
+
+#include "../VIDEO/DRAWSF3000.h"
+#include "../JOY/JOY.H"
+#include "../AUDIO/sf3000_audio.h"
+
+#endif
